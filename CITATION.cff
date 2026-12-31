@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SSRFlank: genome-scale SSR primer design from MISA to Primer3"
+type: software
+authors:
+  - family-names: Dubey
+    given-names: Himanshu
+    affiliation: CSB-ISBR
+version: 1.0.0
+doi: 10.5281/zenodo.25829899
+date-released: 2026-12-31
+repository-code: "https://github.com/Hemu-bt/SSRFlank"
